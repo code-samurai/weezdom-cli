@@ -43,7 +43,7 @@ pip-tools==7.6.2
     # via weezdom-cli (pyproject.toml)
 pluggy==1.7.0
     # via pytest
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   pytest
     #   rich
